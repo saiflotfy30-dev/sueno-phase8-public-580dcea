@@ -1,0 +1,4 @@
+phase eight
+base fixture
+normalized content
+thread target
